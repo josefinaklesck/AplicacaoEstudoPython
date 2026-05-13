@@ -10,14 +10,15 @@ cliente_cadastrado = resposta_cadastro == 's'
 desconto_percentual = 0.0  # Começamos com 0% de desconto
 
 # Verifica o desconto pelo valor da compra
-if valor_compra > 500:
+if valor_compra >= 500:
     desconto_percentual = 0.20  # 20% de desconto
-elif valor_compra > 200:
+elif valor_compra >= 200:
     desconto_percentual = 0.10  # 10% de desconto
 
 # Verifica o desconto extra do cadastro
 if cliente_cadastrado:
     desconto_percentual += 0.05  # Adiciona 5% extra (0.05)
+
 
 # 3. Cálculo
 valor_do_desconto = valor_compra * desconto_percentual
